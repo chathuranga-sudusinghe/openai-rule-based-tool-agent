@@ -4,7 +4,7 @@ from llm import OpenAILLM
 
 def main():
     print("Starting Simple OpenAI Chat Agent...")
-    print("Type 'exit' to stop.\\n")
+    print("Type 'exit' to stop.\n")
 
     llm = OpenAILLM()
     agent = SimpleChatAgent(llm)
@@ -17,7 +17,7 @@ def main():
             break
 
         response = agent.run(user_message)
-        print(f"Agent: {response}\\n")
+        print(f"Agent: {response}\n")
 
 
 if __name__ == "__main__":
