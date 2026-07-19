@@ -1,2 +1,2 @@
-openai
-python-dotenv
+openai==2.44.0
+python-dotenv==1.2.2
